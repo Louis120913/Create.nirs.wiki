@@ -25,7 +25,7 @@ If you have any questions about using these scripts, please contact me via: loui
 
 ### <其他改動補充>
 * 轉濃度的程式碼中 透過除以短通道的長度，後來則是利用ceil無條件進位的function用來做pathlength的excel索引（取值），會這麼做是因為GUI的參數被嚴格要求格式，另一部分原因是亂動之後程式會崩潰XD
-* dpf各行=不同波長平均光子路徑長(mm)/SDS間隔(15mm或30mm) GUI介面我用44.1~44.5代表44個波長的1~5號受試者所需要讀取的dpf資料
+* dpf各行=不同波長平均光子路徑長(mm)/SDS間隔(15mm或30mm) GUI介面我用44.1-44.5代表44個波長的1-5號受試者所需要讀取的dpf資料
 * diag是斜對角的矩陣(可以上網查他的功能)，用它的原因是因為我們的ppf是wavelength-dependance的
 
 
