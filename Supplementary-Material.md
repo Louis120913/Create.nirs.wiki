@@ -3,7 +3,7 @@
 `y2(:,k:k+1) = ((rho*diag(dpf(:,fin)')*e)\ y(:,[idx1 idx2'])')';`
 
 
-### <[tCCA](https://docs.google.com/document/d/1DVkAx_7qGWETOa57GnvBSOXoRNO6wpgh/edit)>
+### <[tCCA Parameters](https://docs.google.com/document/d/1DVkAx_7qGWETOa57GnvBSOXoRNO6wpgh/edit)>
 
 
 ### <可能會用上的東東>
