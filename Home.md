@@ -1,6 +1,10 @@
 Welcome to the Create.nirs wiki!
+
 If you have any questions about using these scripts, please contact me via: louis120913@gmail.com
 
+
+***
+<說明筆記>
 8/19那個版本是for五個人的，後來我改了3個script，但是input的.nirs參數會有點不一樣。(為了方便測試有很多mark起來的地方)
 
 
