@@ -29,59 +29,58 @@ If you have any questions about using these scripts, please contact me via: loui
 * diag是斜對角的矩陣(可以上網查他的功能)，用它的原因是因為我們的ppf是wavelength-dependance的
 
 4.
-`MainGUI.m`
+MainGUI.m
 
-`linecolors = linecolor(iColor:iColor+length(iWl)-1,:);`
+linecolors = linecolor(iColor:iColor+length(iWl)-1,:);
 
-	`(1173`
+	1173
+	        hl = plot(hAxes, t(iS(ii))*[1 1], yrange, linestyle);
 
-	        `hl = plot(hAxes, t(iS(ii))*[1 1], yrange, linestyle);`
+	        set(hl, 'linewidth',1.5);
 
-	        `set(hl, 'linewidth',1.5);`
+	        set(hl, 'color',CondColTbl(iCond,:));
 
-	        `set(hl, 'color',CondColTbl(iCond,:));`
+	1183
 
-	`1183`
+	        % trick the legend into only showing solid lines.
 
-	        `% trick the legend into only showing solid lines.`
+	        hLg(kk) = plot(hAxes, t(iS(1))*[1 1],yrange,'-', 'linewidth',4, 'visible','off');
 
-	        `hLg(kk) = plot(hAxes, t(iS(1))*[1 1],yrange,'-', 'linewidth',4, 'visible','off');`
+	        set(hLg(kk),'color',CondColTbl(iCond,:));
 
-	        `set(hLg(kk),'color',CondColTbl(iCond,:));`
+	        idxLg(kk) = iCond;
 
-	        `idxLg(kk) = iCond;`
+	        kk=kk+1;)
 
-	        `kk=kk+1;)`
+DisplayDataRawOrOD
 
-`DisplayDataRawOrOD`
+	line 32 
 
-	`• line 32 `
+	if ~exist('linestyle','var')
 
-	`if ~exist('linestyle','var')`
+	%     linestyle = {'-',':','--'}; %調整繪圖樣式
 
-	`%     linestyle = {'-',':','--'}; %調整繪圖樣式`
+	    linestyle = {'--','-',':'};
 
-	    `linestyle = {'--','-',':'};`
+	line 42-44
 
-	`• line 42-44`
+	% linewidth = [2,2,2,2,2,2];
 
-	`% linewidth = [2,2,2,2,2,2];`
+	linewidth = ones(1,44); %線寬(設1即可)
 
-	`linewidth = ones(1,44); %線寬(設1即可) `
+	line 50-55
 
-	`• line 50-55`
+	        set(h, 'linestyle', linestyle{ch(chLst(ii))}); %多波長繪圖顯示設定
 
-	        `set(h, 'linestyle', linestyle{ch(chLst(ii))}); %多波長繪圖顯示設定`
+	        set(h, 'linewidth', linewidth(wl(iWl)));
 
-	        `set(h, 'linewidth', linewidth(wl(iWl)));`
+	        set(h, 'color',  linecolor(iWl,:));
 
-	        `set(h, 'color',  linecolor(iWl,:));`
-
-	`%         set(h, 'color', linecolor{wl(iWl))}); %讀取CSV自製色碼??`
-
-
-`InitAxesSDG.m 替換版本`
+	%       set(h, 'color', linecolor{wl(iWl))}); %讀取CSV自製色碼??
 
 
-`改波長視窗大小: command>guide 叫出選單後調整大小後還原(替換MainGui figure)`
+InitAxesSDG.m 替換版本
+
+
+改波長視窗大小: command>guide 叫出選單後調整大小後還原(替換MainGui figure)
 
